@@ -137,8 +137,13 @@ export default function App() {
           <button type="button" className="btn btn-primary" onClick={handleSave}>
             {isSaved ? 'تحديث' : 'حفظ'}
           </button>
-          <button type="button" className="btn btn-dark" onClick={() => window.print()}>
-            طباعة / PDF
+          <button
+            type="button"
+            className="btn btn-dark"
+            title="طباعة أو حفظ كملف PDF"
+            onClick={() => window.print()}
+          >
+            طباعة
           </button>
         </div>
       </div>
