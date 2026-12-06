@@ -44,7 +44,7 @@ textarea {
 .app {
   max-width: 1180px;
   margin: 0 auto;
-  padding: 0 12px 110px;
+  padding: 0 12px 128px;
 }
 
 /* ---------- header ---------- */
@@ -580,11 +580,10 @@ textarea {
   inset-inline: 0;
   bottom: 0;
   z-index: 30;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
   background: rgba(255, 255, 255, 0.96);
   border-top: 1px solid var(--line);
   backdrop-filter: blur(8px);
@@ -592,7 +591,9 @@ textarea {
 
 .actionbar-total {
   display: flex;
-  flex-direction: column;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
   line-height: 1.25;
   min-width: 0;
 }
@@ -611,13 +612,15 @@ textarea {
 }
 
 .actionbar-buttons {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 6px;
 }
 
 .actionbar .btn {
-  padding: 10px 11px;
-  font-size: 13px;
+  padding: 10px 8px;
+  font-size: 13.5px;
+  text-align: center;
 }
 
 /* ---------- drawer ---------- */
@@ -776,8 +779,18 @@ textarea {
     background: transparent;
     border-top: 0;
     padding: 8px 0 20px;
-    justify-content: flex-end;
+    grid-template-columns: auto auto;
+    justify-content: end;
+    align-items: center;
     gap: 16px;
+  }
+
+  .actionbar-total {
+    gap: 10px;
+  }
+
+  .actionbar-buttons {
+    grid-template-columns: repeat(3, auto);
   }
 
   .drawer-backdrop {
