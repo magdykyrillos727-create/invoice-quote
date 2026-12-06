@@ -11,7 +11,6 @@ import {
   saveDraft,
   saveSettings
 } from './lib/storage.js'
-import { formatMoney } from './lib/format.js'
 
 export default function App() {
   const [documents, setDocuments] = useState(loadDocuments)
@@ -126,10 +125,6 @@ export default function App() {
       </main>
 
       <div className="actionbar no-print">
-        <div className="actionbar-total">
-          <span>الإجمالي</span>
-          <strong>{formatMoney(totals.total, draft.currency, draft.lang)}</strong>
-        </div>
         <div className="actionbar-buttons">
           <button type="button" className="btn btn-ghost" onClick={handleNew}>
             جديد
