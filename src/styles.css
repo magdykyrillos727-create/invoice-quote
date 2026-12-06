@@ -594,7 +594,7 @@ textarea {
   align-items: baseline;
   justify-content: space-between;
   gap: 8px;
-  line-height: 1.25;
+  line-height: 1.7;
   min-width: 0;
 }
 
@@ -803,6 +803,16 @@ textarea {
 
   .toast {
     bottom: 24px;
+  }
+}
+
+@media (max-width: 959px) {
+  .pane {
+    display: none;
+  }
+
+  .pane.show {
+    display: block;
   }
 }
 
